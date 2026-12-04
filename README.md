@@ -227,7 +227,7 @@
   />
   <br><br>
   <img 
-    src="https://github-stats-dun-chi.vercel.app/api/top-langs?username=jarif87&theme=dracula&layout=normal" 
+    src="https://github-stats-dun-chi.vercel.app/api/top-langs?username=jarif87&theme=dracula&layout=normal&v=2" 
     alt="Most Used Languages" 
     width="620"
   />
