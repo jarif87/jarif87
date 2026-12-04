@@ -1,12 +1,14 @@
+
 <div align="center">
   <h3>🏆 GitHub Trophies</h3>
-  
-  <img 
-    src="https://github-stats-dun-chi.vercel.app/?username=jarif87&theme=algolia" 
-    alt="Github Trophies"
+
+  <img
+    src="https://github-stats-dun-chi.vercel.app/api/trophy?username=jarif87&theme=algolia"
+    alt="GitHub Trophies"
     width="850"
   />
-</div> 
+</div>
+
 
 
 
