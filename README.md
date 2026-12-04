@@ -233,7 +233,7 @@
 
   <img
     style="display:block; margin:0 auto;"
-    src="https://github-stats-dun-chi.vercel.app/api/top-langs?username=jarif87&amp;theme=dracula&amp;layout=normal&amp;cache_seconds=60&amp;v=5"
+    src="https://github-stats-dun-chi.vercel.app/api/top-langs?username=jarif87&amp;theme=dracula&amp;layout=normal&amp;cache_seconds=3600&amp;v=6"
     alt="Most Used Languages"
     width="620"
   />
