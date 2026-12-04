@@ -212,33 +212,40 @@
 
 
 
-
 <div align="center">
   <h3>⚡ GitHub Statistics</h3>
-  <img 
-    src="https://github-stats-dun-chi.vercel.app/api?username=jarif87&theme=algolia" 
-    alt="GitHub Stats" 
-    width="420"
-    loading="eager"
-  />
-  <br><br>
-  <img 
-    src="https://github-stats-dun-chi.vercel.app/api/contribution-stats?username=jarif87&theme=tokyonight&layout=card" 
-    alt="GitHub Streak" 
+
+  <img
+    src="https://github-stats-dun-chi.vercel.app/api?username=jarif87&theme=algolia"
+    alt="GitHub Stats"
     width="420"
   />
+
   <br><br>
-  <img 
-    src="https://github-stats-dun-chi.vercel.app/api/top-langs?username=jarif87&theme=dracula&layout=normal&v=4" 
-    alt="Most Used Languages" 
+
+  <img
+    src="https://github-stats-dun-chi.vercel.app/api/contribution-stats?username=jarif87&theme=tokyonight&layout=card"
+    alt="Contribution Statistics"
+    width="420"
+  />
+
+  <br><br>
+
+  <img
+    src="https://github-stats-dun-chi.vercel.app/api/top-langs?username=jarif87&theme=dracula&layout=normal&v=4"
+    alt="Most Used Languages"
     width="620"
   />
 </div>
 
-
+<br>
 
 <div align="center">
-  <img src="https://github-stats-dun-chi.vercel.app/api/contributions?username=jarif87&design=2&theme=dracula&palette=dracula&title_color=58a6ff&text_color=f8f8f2&bg_color=282a36&border_color=6272a4&snake_color=50fa7b&snake_head_color=ff79c6&icon_color=8be9fd" alt=1777313375"Contribution Graph" width="100%" />
+  <img
+    src="https://github-stats-dun-chi.vercel.app/api/contributions?username=jarif87&design=2&theme=dracula&palette=dracula&title_color=58a6ff&text_color=f8f8f2&bg_color=282a36&border_color=6272a4&snake_color=50fa7b&snake_head_color=ff79c6&icon_color=8be9fd"
+    alt="Contribution Graph"
+    width="100%"
+  />
 </div>
    
   
