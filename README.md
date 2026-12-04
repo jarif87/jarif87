@@ -221,7 +221,7 @@
     width="420"
   />
 
-  <br><br>
+  
 
   <img
     src="https://github-stats-dun-chi.vercel.app/api/contribution-stats?username=jarif87&theme=tokyonight&layout=card"
@@ -229,7 +229,7 @@
     width="420"
   />
 
-  <br><br>
+  
 
   <img
     src="https://github-stats-dun-chi.vercel.app/api/top-langs?username=jarif87&theme=dracula&layout=normal&v=4"
@@ -238,7 +238,7 @@
   />
 </div>
 
-<br>
+
 
 
 <div align="center">
