@@ -2,7 +2,7 @@
   <h3>🏆 GitHub Trophies</h3>
   
   <img 
-    src="https://trophy.benkou.dev/?username=jarif87&theme=algolia" 
+    src="https://github-stats-dun-chi.vercel.app/?username=jarif87&theme=algolia" 
     alt="Github Trophies"
     width="850"
   />
