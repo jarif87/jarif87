@@ -215,20 +215,20 @@
 <div align="center">
   <h3>⚡ GitHub Statistics</h3>
   <img 
-    src="https://github-readme-stats-salesp07.vercel.app/api?username=jarif87&show_icons=true&theme=tokyonight" 
+    src="https://github-stats-dun-chi.vercel.app/api?username=jarif87&theme=algolia" 
     alt="GitHub Stats" 
     width="420"
     loading="eager"
   />
   <br><br>
   <img 
-    src="https://streak-stats.demolab.com/?user=jarif87&theme=tokyonight" 
+    src="https://github-stats-dun-chi.vercel.app/api/contribution-stats?username=jarif87&theme=tokyonight&layout=card" 
     alt="GitHub Streak" 
     width="420"
   />
   <br><br>
   <img 
-    src="https://github-readme-stats-one-bice.vercel.app/api/top-langs/?username=jarif87&layout=compact&theme=tokyonight" 
+    src="https://github-stats-dun-chi.vercel.app/api/top-langs?username=jarif87&theme=dracula&layout=normal" 
     alt="Most Used Languages" 
     width="620"
   />
