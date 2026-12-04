@@ -236,7 +236,7 @@
 
 
 <div align="center">
-  <img src="https://github-stats-dun-chi.vercel.app/api/contributions?username=jarif87&design=2&theme=radical" alt=1777313375"Contribution Graph" width="100%" />
+  <img src="https://github-stats-dun-chi.vercel.app/api/contributions?username=jarif87&design=2&theme=dracula&palette=dracula&title_color=58a6ff&text_color=f8f8f2&bg_color=282a36&border_color=6272a4&snake_color=50fa7b&snake_head_color=ff79c6&icon_color=8be9fd" alt=1777313375"Contribution Graph" width="100%" />
 </div>
    
   
