@@ -213,22 +213,23 @@
 
 <div align="center">
   <h3>⚡ GitHub Statistics</h3>
-  <img
-    src="https://github-stats-dun-chi.vercel.app/api?username=jarif87&theme=algolia&show_icons=true"
-    alt="GitHub Stats"
+  <img 
+    src="https://github-stats-dun-chi.vercel.app/api?username=jarif87&theme=algolia" 
+    alt="GitHub Stats" 
+    width="420"
+    loading="eager"
+  />
+  <br><br>
+  <img 
+    src="https://github-stats-dun-chi.vercel.app/api/contribution-stats?username=jarif87&theme=tokyonight&layout=card" 
+    alt="GitHub Streak" 
     width="420"
   />
   <br><br>
-  <img
-    src="https://github-stats-dun-chi.vercel.app/api/contributions?username=jarif87&theme=tokyonight&design=1"
-    alt="Contribution Graph"
+  <img 
+    src="https://github-stats-dun-chi.vercel.app/api/top-langs?username=jarif87&theme=dracula&layout=normal" 
+    alt="Most Used Languages" 
     width="620"
-  />
-  <br><br>
-  <img
-    src="https://github-stats-dun-chi.vercel.app/api/top-langs?username=jarif87&theme=dracula&layout=normal"
-    alt="Most Used Languages"
-    width="420"
   />
 </div>
 
