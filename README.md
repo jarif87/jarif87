@@ -237,7 +237,7 @@
 
 
 <div align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=jarif87&bg_color=0D1117&color=58A6FF&line=FF69B4&point=1777313375&area=true&hide_border=true" alt=1777313375"Contribution Graph" width="100%" />
+  <img src="https://github-stats-dun-chi.vercel.app/api/contributions?username=jarif87&design=2&theme=radical" alt=1777313375"Contribution Graph" width="100%" />
 </div>
    
   
