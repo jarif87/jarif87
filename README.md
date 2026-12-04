@@ -213,33 +213,32 @@
 
 
 
+
 <div align="center">
-  <h3>⚡GitHub Statistics</h3>
+  <h3>⚡ GitHub Statistics</h3>
 
-  <div>
-    <img
-      src="https://github-stats-dun-chi.vercel.app/api?username=jarif87&theme=algolia"
-      alt="GitHub Stats"
-      width="420"
-    />
-  </div>
+  <img
+    style="display:block; margin:0 auto;"
+    src="https://github-stats-dun-chi.vercel.app/api?username=jarif87&amp;theme=algolia&amp;cache_seconds=60&amp;v=2"
+    alt="GitHub Stats"
+    width="420"
+  />
 
-  <div>
-    <img
-      src="https://github-stats-dun-chi.vercel.app/api/contribution-stats?username=jarif87&theme=tokyonight&layout=card"
-      alt="Contribution Statistics"
-      width="420"
-    />
-  </div>
+  <img
+    style="display:block; margin:0 auto;"
+    src="https://github-stats-dun-chi.vercel.app/api/contribution-stats?username=jarif87&amp;theme=tokyonight&amp;layout=card&amp;cache_seconds=60&amp;v=2"
+    alt="Contribution Statistics"
+    width="420"
+  />
 
-  <div>
-    <img
-      src="https://github-stats-dun-chi.vercel.app/api/top-langs?username=jarif87&theme=dracula&layout=normal&v=4"
-      alt="Most Used Languages"
-      width="620"
-    />
-  </div>
+  <img
+    style="display:block; margin:0 auto;"
+    src="https://github-stats-dun-chi.vercel.app/api/top-langs?username=jarif87&amp;theme=dracula&amp;layout=normal&amp;cache_seconds=60&amp;v=5"
+    alt="Most Used Languages"
+    width="620"
+  />
 </div>
+
 
 
 
